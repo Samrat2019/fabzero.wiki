@@ -4,6 +4,7 @@ Today was the firs day of 3 weeks Pre-Fab Training Programs at STPI-Bhubaneswar.
 ### We have a very friendly mentors with us :
 1. Mr. Francisco 
 2. Mr. Shibu
+
 Today we had a tour to the Fab lab located at 2nd Floor of our office premises.
 During our visit to lab we visited and saw different equipment's available in the lab.
 Equipment's we saw in the Lab are as follows:
